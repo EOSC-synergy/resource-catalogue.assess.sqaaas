@@ -15,46 +15,46 @@ sqa_criteria:
     repos:
       github.com/madgeek-arc/resource-catalogue git:
         commands:
-        - /usr/bin/env sh .sqa/script.violet_productive_grizzly.sh
-        container: qc.acc_mist_visionary_rattlesnake
+        - /usr/bin/env sh .sqa/script.porcelain_supportive_stingray.sh
+        container: qc.acc_kiwi_serene_clownfish
   QC.Doc:
     repos:
       github.com/madgeek-arc/resource-catalogue find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.thistle_wondrous_gull.sh
-        container: qc.doc_beige_alert_opossum
+        - /usr/bin/env sh .sqa/script.marigold_easygoing_sphinx.sh
+        container: qc.doc_raven_resilient_ostrich
       github.com/madgeek-arc/resource-catalogue git:
         commands:
-        - /usr/bin/env sh .sqa/script.dahlia_calm_manatee.sh
-        container: qc.doc_lime_joyful_camel
+        - /usr/bin/env sh .sqa/script.espresso_intuitive_wolverine.sh
+        container: qc.doc_clementine_zealous_squirrel
       github.com/madgeek-arc/resource-catalogue markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.cinnamon_romantic_lynx.sh
-        container: qc.doc_white_mature_warthog
+        - /usr/bin/env sh .sqa/script.saffron_tranquil_crane.sh
+        container: qc.doc_dusk_innocent_ostrich
   QC.Lic:
     repos:
       github.com/madgeek-arc/resource-catalogue licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.poppy_clever_wombat.sh
-        container: qc.lic_heather_focused_wolverine
+        - /usr/bin/env sh .sqa/script.mauve_artistic_opossum.sh
+        container: qc.lic_sapphire_protective_caiman
   QC.Sty:
     repos:
       github.com/madgeek-arc/resource-catalogue checkstyle:
         commands:
-        - /usr/bin/env sh .sqa/script.ebony_easygoing_turtle.sh
-        container: qc.sty_pine_bold_gerbil
+        - /usr/bin/env sh .sqa/script.persimmon_adaptable_hydra.sh
+        container: qc.sty_pansy_sarcastic_gazelle
       github.com/madgeek-arc/resource-catalogue hadolint:
         commands:
-        - /usr/bin/env sh .sqa/script.bronze_humble_newt.sh
-        container: qc.sty_gunmetal_adventurous_orangutan
+        - /usr/bin/env sh .sqa/script.butter_harmonious_spren.sh
+        container: qc.sty_ebony_rustic_macaw
       github.com/madgeek-arc/resource-catalogue jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.raven_eager_newt.sh
-        container: qc.sty_rust_clever_dolphin
+        - /usr/bin/env sh .sqa/script.ginger_amiable_manatee.sh
+        container: qc.sty_puce_reliable_koala
   QC.Ver:
     repos:
       github.com/madgeek-arc/resource-catalogue get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.glaucous_savvy_frog.sh
-        container: qc.ver_slate_loving_dhole
+        - /usr/bin/env sh .sqa/script.jet_positive_hawk.sh
+        container: qc.ver_tide_scrappy_seal
 timeout: 5400
